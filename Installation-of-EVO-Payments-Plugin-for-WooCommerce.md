@@ -45,6 +45,7 @@ Notes:
 * Password: (replace with your API password, should be several digits e.g. 1234) 
 * Brand ID: (replace with your brand ID, should be several digit e.g. 22222000) 
 * Payment mode: there are three options to choose: Iframe/Redirect/HostedPaypage
+* Logging: tick this box to log the transaction callback and Check Status responses. It is recommended to have this enabled.
 
 Note: the Test URL fields in the below screenshots will be removed in a later release.
 ![config1](https://user-images.githubusercontent.com/20408449/64356064-26b9df80-cffa-11e9-8074-2f541b024533.png)
